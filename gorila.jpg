@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Google Maps</title>
+    <meta charset="UTF-8">
+    <style>
+        body{
+            margin:0;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            background:white;
+        }
+        img{
+            max-width:100%;
+            max-height:100%;
+        }
+    </style>
+</head>
+<body>
+    <img src="gorila.jpg" alt="Maps">
+</body>
+</html>
